@@ -106,4 +106,4 @@ All four queries were tested in PostgreSQL 17 with the sample data (5 users, 7 e
 ---
 
 ## Viva Video
-Viva video link: _to be added_
+[Viva videos: all four answers (Google Drive folder)](https://drive.google.com/drive/folders/11H7Z5_5QUADXwp1wjzxjduXcxl4H-RJI?usp=sharing)
